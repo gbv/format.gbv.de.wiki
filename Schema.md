@@ -39,6 +39,7 @@ A field specification is a JSON object with keys:
 * `types` and `categories` ???
 * `subfields` with subfield specification (optional)
 * `historical-subfields` (rename to deprecated???)
+* `modified`, an optional timestamp
     
 ## Leader specification
 
@@ -61,6 +62,7 @@ with keys:
 * `order`: an integer to optionally require subfields order. Incomplete orders
   are allowed, e.g. to place some subfields and let the rest unordered
 * `pica3`, the corresponding Pica3 sequence (only in PICA)
+* `modified`, an optional timestamp
 
 ## See Also
 
