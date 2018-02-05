@@ -1,7 +1,7 @@
-# MARC Schema and PICA Schema
+# Field-SubField-Schemas (FSFS)
 
-This file contains description of a JSON format for schema files of MARC format
-and PICA format. Such schema files define which data fields and subfields exist
+This file contains description of a JSON format for **schema files of MARC format
+and PICA format**. Such schema files define which data fields and subfields exist
 with which meaning in a given application of MARC or PICA.
  
 ## Root elements
