@@ -4,6 +4,7 @@
 * [ ] MARC
 * [ ] BibTeX
 * [ ] MAB2
+* [ ] allegro
 * [ ] LIDO
 * [ ] Dublin Core
 * [ ] RIS
