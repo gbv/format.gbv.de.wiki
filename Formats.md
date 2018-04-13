@@ -1,1 +1,0 @@
-See https://github.com/gbv/format.gbv.de/issues/12
